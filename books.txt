@@ -1,0 +1,5 @@
+101,Python Basics,1
+102,DevOps Guide,5
+103,Kubernetes Handbook,4
+104,Docker Essentials,6
+105,Azure Fundamentals,2
